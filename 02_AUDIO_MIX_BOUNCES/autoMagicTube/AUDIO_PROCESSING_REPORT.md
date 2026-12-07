@@ -3,14 +3,14 @@
 - **Generated:** `2026-12-07 18:14 AEDT`
 - **Read-Only Source Multitracks:** `/Volumes/PeteSSD/donkeys/donkeysliveatthehalloct2026/01_AUDIO_PRODUCTION/02_Logic_Pro_Sessions/LiveAtTheHallOct172026/Audio Files`
 - **Output Root:** `/Volumes/PeteSSD/donkeys/donkeysliveatthehalloct2026/02_AUDIO_MIX_BOUNCES/autoMagicTube`
-- **Non-Destructive Guarantee:** All raw Logic Pro session WAVs in `01_AUDIO_PRODUCTION/` remain 100% untouched. All outputs (`48 kHz / 24-bit PCM WAV`, lossless `FLAC`, `-14.0 LUFS` / `-1.5 dBTP` master) live exclusively inside `/Volumes/PeteSSD/donkeys/donkeysliveatthehalloct2026/02_AUDIO_MIX_BOUNCES/autoMagicTube`.
+- **Non-Destructive Guarantee:** All raw Logic Pro session WAVs in `01_AUDIO_PRODUCTION/` remain 100% untouched. All outputs (`48 kHz / 24-bit PCM WAV`, lossless `FLAC`, `192 kbps` ID3v2.3 `MP3`, `-14.0 LUFS` / `-1.5 dBTP` master) live exclusively inside `/Volumes/PeteSSD/donkeys/donkeysliveatthehalloct2026/02_AUDIO_MIX_BOUNCES/autoMagicTube`.
 
 ## Rendered Sets Overview
 | Band / Set | Pass ID | Output Folder | Duration | Channels | Songs | Measured Master (RMS / Peak) | Links |
 | :--- | :--- | :--- | ---: | :--- | ---: | :--- | :--- |
-| **The Rock Pigeons** | `pass_07` | `01_The_Rock_Pigeons/` | 21.1 min | 10 active (2 silent omitted) | 2 | `-18.23 dBFS` / `-1.62 dBFS` (pre `-11.02 LUFS`) | [WAV](./01_The_Rock_Pigeons/01_Final_Master/01_The_Rock_Pigeons_Mastered_Soundtrack.wav) · [Report](./01_The_Rock_Pigeons/mix_report.md) |
-| **The Jazz Donkeys — Set 1** | `pass_09` | `02_The_Jazz_Donkeys_Set_1/` | 37.3 min | 10 active (2 silent omitted) | 8 | `-18.15 dBFS` / `-1.46 dBFS` (pre `-10.64 LUFS`) | [WAV](./02_The_Jazz_Donkeys_Set_1/01_Final_Master/02_The_Jazz_Donkeys_Set_1_Mastered_Soundtrack.wav) · [Report](./02_The_Jazz_Donkeys_Set_1/mix_report.md) |
-| **The Jazz Donkeys — Set 2** | `pass_10` | `03_The_Jazz_Donkeys_Set_2/` | 32.2 min | 12 active (0 silent omitted) | 8 | `-18.15 dBFS` / `-1.42 dBFS` (pre `-10.50 LUFS`) | [WAV](./03_The_Jazz_Donkeys_Set_2/01_Final_Master/03_The_Jazz_Donkeys_Set_2_Mastered_Soundtrack.wav) · [Report](./03_The_Jazz_Donkeys_Set_2/mix_report.md) |
+| **The Rock Pigeons** | `pass_07` | `01_The_Rock_Pigeons/` | 21.1 min | 10 active (2 silent omitted) | 2 | `-18.23 dBFS` / `-1.62 dBFS` (pre `-11.02 LUFS`) | [WAV](./01_The_Rock_Pigeons/01_Final_Master/01_The_Rock_Pigeons_Mastered_Soundtrack.wav) · [MP3](./01_The_Rock_Pigeons/01_Final_Master/01_The_Rock_Pigeons_Mastered_Soundtrack.mp3) · [Report](./01_The_Rock_Pigeons/mix_report.md) |
+| **The Jazz Donkeys — Set 1** | `pass_09` | `02_The_Jazz_Donkeys_Set_1/` | 37.3 min | 10 active (2 silent omitted) | 8 | `-18.15 dBFS` / `-1.46 dBFS` (pre `-10.64 LUFS`) | [WAV](./02_The_Jazz_Donkeys_Set_1/01_Final_Master/02_The_Jazz_Donkeys_Set_1_Mastered_Soundtrack.wav) · [MP3](./02_The_Jazz_Donkeys_Set_1/01_Final_Master/02_The_Jazz_Donkeys_Set_1_Mastered_Soundtrack.mp3) · [Report](./02_The_Jazz_Donkeys_Set_1/mix_report.md) |
+| **The Jazz Donkeys — Set 2** | `pass_10` | `03_The_Jazz_Donkeys_Set_2/` | 32.2 min | 12 active (0 silent omitted) | 8 | `-18.15 dBFS` / `-1.42 dBFS` (pre `-10.50 LUFS`) | [WAV](./03_The_Jazz_Donkeys_Set_2/01_Final_Master/03_The_Jazz_Donkeys_Set_2_Mastered_Soundtrack.wav) · [MP3](./03_The_Jazz_Donkeys_Set_2/01_Final_Master/03_The_Jazz_Donkeys_Set_2_Mastered_Soundtrack.mp3) · [Report](./03_The_Jazz_Donkeys_Set_2/mix_report.md) |
 
 ## Pass Discovery & Raw Source File Mapping
 Logic recorded multiple distinct passes into the same `Audio Files/` directory, including a short soundcheck kick take (`Kick #01.wav`) that shifted subsequent `Kick` filenames by `+1` relative to the other 11 mics, plus two mono `FX Submix L` return files per pass. `discover_multitrack_passes(...)` groups simultaneous recordings by **exact byte size (±64 KB tolerance)** rather than naive `#NN` suffix matching:
@@ -46,7 +46,7 @@ Every set passes through a deterministic, recipe-driven pipeline (`mix_recipe.js
 ## Set Detail — The Rock Pigeons (`pass_07` -> `01_The_Rock_Pigeons/`)
 
 - **Folder:** `./01_The_Rock_Pigeons/`
-- **Deliverables:** `01_Final_Master/01_The_Rock_Pigeons_Mastered_Soundtrack.wav` + `.flac` · `02_Processed_Tracks/` (13 WAVs) · `03_Grouped_Stems/` (5 WAVs) · [mix_recipe.json](./01_The_Rock_Pigeons/mix_recipe.json) · [mix_report.md](./01_The_Rock_Pigeons/mix_report.md)
+- **Deliverables:** `01_Final_Master/01_The_Rock_Pigeons_Mastered_Soundtrack.wav` + `.flac` + `.mp3` · `Songs/` (2 WAVs) · `Songs_MP3/` (2 MP3s) · `02_Processed_Tracks/` (13 WAVs) · `03_Grouped_Stems/` (5 WAVs) · [mix_recipe.json](./01_The_Rock_Pigeons/mix_recipe.json) · [mix_report.md](./01_The_Rock_Pigeons/mix_report.md)
 - **Omitted Silent Tracks (100% silent at `-69` to `-75 dBFS`, skipped from `02_Processed_Tracks/`):** `KEYS L`, `KEYS R`
 
 
@@ -103,7 +103,7 @@ Every set passes through a deterministic, recipe-driven pipeline (`mix_recipe.js
 ## Set Detail — The Jazz Donkeys — Set 1 (`pass_09` -> `02_The_Jazz_Donkeys_Set_1/`)
 
 - **Folder:** `./02_The_Jazz_Donkeys_Set_1/`
-- **Deliverables:** `01_Final_Master/02_The_Jazz_Donkeys_Set_1_Mastered_Soundtrack.wav` + `.flac` · `02_Processed_Tracks/` (13 WAVs) · `03_Grouped_Stems/` (5 WAVs) · [mix_recipe.json](./02_The_Jazz_Donkeys_Set_1/mix_recipe.json) · [mix_report.md](./02_The_Jazz_Donkeys_Set_1/mix_report.md)
+- **Deliverables:** `01_Final_Master/02_The_Jazz_Donkeys_Set_1_Mastered_Soundtrack.wav` + `.flac` + `.mp3` · `Songs/` (8 WAVs) · `Songs_MP3/` (8 MP3s) · `02_Processed_Tracks/` (13 WAVs) · `03_Grouped_Stems/` (5 WAVs) · [mix_recipe.json](./02_The_Jazz_Donkeys_Set_1/mix_recipe.json) · [mix_report.md](./02_The_Jazz_Donkeys_Set_1/mix_report.md)
 - **Omitted Silent Tracks (100% silent at `-69` to `-75 dBFS`, skipped from `02_Processed_Tracks/`):** `KEYS L`, `KEYS R`
 
 
@@ -166,7 +166,7 @@ Every set passes through a deterministic, recipe-driven pipeline (`mix_recipe.js
 ## Set Detail — The Jazz Donkeys — Set 2 (`pass_10` -> `03_The_Jazz_Donkeys_Set_2/`)
 
 - **Folder:** `./03_The_Jazz_Donkeys_Set_2/`
-- **Deliverables:** `01_Final_Master/03_The_Jazz_Donkeys_Set_2_Mastered_Soundtrack.wav` + `.flac` · `02_Processed_Tracks/` (15 WAVs) · `03_Grouped_Stems/` (5 WAVs) · [mix_recipe.json](./03_The_Jazz_Donkeys_Set_2/mix_recipe.json) · [mix_report.md](./03_The_Jazz_Donkeys_Set_2/mix_report.md)
+- **Deliverables:** `01_Final_Master/03_The_Jazz_Donkeys_Set_2_Mastered_Soundtrack.wav` + `.flac` + `.mp3` · `Songs/` (8 WAVs) · `Songs_MP3/` (8 MP3s) · `02_Processed_Tracks/` (15 WAVs) · `03_Grouped_Stems/` (5 WAVs) · [mix_recipe.json](./03_The_Jazz_Donkeys_Set_2/mix_recipe.json) · [mix_report.md](./03_The_Jazz_Donkeys_Set_2/mix_report.md)
 
 ### Phase & Polarity Checks
 - `OH L/OH R`: correlation `-0.0577` -> `in-phase`
@@ -227,7 +227,7 @@ Every set passes through a deterministic, recipe-driven pipeline (`mix_recipe.js
 ---
 
 ## Collaborator & Re-Mixing Guide
-- **Listening / Video Mastering (`01_Final_Master/`):** Use `<SetName>_Mastered_Soundtrack.wav` (48 kHz / 24-bit `-14 LUFS`) or `.flac` directly in Final Cut Pro, DaVinci Resolve, or release packaging. Individual song cuts live in `01_Final_Master/Songs/`.
+- **Listening / Video Mastering (`01_Final_Master/`):** Use `<SetName>_Mastered_Soundtrack.wav` (48 kHz / 24-bit `-14 LUFS`) or `.flac` directly in Final Cut Pro, DaVinci Resolve, or release packaging. Individual song WAV cuts live in `01_Final_Master/Songs/`. For lightweight streaming and quick band sharing, use `<SetName>_Mastered_Soundtrack.mp3` and `01_Final_Master/Songs_MP3/*.mp3` (`192 kbps` ID3v2.3).
 - **Logic Pro / DAW Re-Mixing (`02_Processed_Tracks/`):** All individual WAVs are **sample-accurate from `00:00`** (48 kHz / 24-bit mono, plus stereo `Hall_Reverb_Bus.wav`), pre-cleaned, de-boomed, and phase-checked—drag them onto parallel tracks at bar 1 beat 1.
 - **Quick NLE Balance Control (`03_Grouped_Stems/`):** Stereo stems (`Drums`, `Bass`, `Keys_Piano`, `Horns`, `Hall_Reverb`) align identically to the full master for quick video-edit ducks or horn rides.
 - **Non-Destructive Recipe Tweaks:** Adjust any per-channel gain, EQ, pan, or reverb send in `<Set>/mix_recipe.json` and re-run `autotube.py mix-multitrack --recipe <Set>/mix_recipe.json` without modifying `01_AUDIO_PRODUCTION/`.
