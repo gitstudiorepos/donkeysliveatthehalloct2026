@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "updated_by_job_id": "tvAutumn1796756061",
+  "cameras": {
+    "03_VIDEO_CAMERAS/ARLO Canon": {
+      "mobility": "fixed",
+      "role": "solo_tight",
+      "framing_notes": "Moody low-angle tight on saxophonist",
+      "quality_score": 0.58,
+      "excluded": false
+    },
+    "03_VIDEO_CAMERAS/CHRIS Panasonic": {
+      "mobility": "roving",
+      "default_role": "wide_stage",
+      "classify_per_track": true,
+      "excluded": false
+    },
+    "03_VIDEO_CAMERAS/PETER Canon": {
+      "mobility": "fixed",
+      "role": "horns",
+      "framing_notes": "Warm medium-wide of horn frontline & double bass",
+      "quality_score": 0.493,
+      "excluded": false
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Wide": {
+      "mobility": "fixed",
+      "role": "exclude",
+      "framing_notes": "Excluded: 360\u00b0 facing back wall / projector screen",
+      "quality_score": 0.459,
+      "excluded": true
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Horns": {
+      "mobility": "fixed",
+      "role": "exclude",
+      "framing_notes": "Excluded: 360\u00b0 facing blank projector screen",
+      "quality_score": 0.428,
+      "excluded": true
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Rhythm": {
+      "mobility": "fixed",
+      "role": "exclude",
+      "framing_notes": "Excluded: 360\u00b0 facing exit sign & double doors",
+      "quality_score": 0.452,
+      "excluded": true
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Stage_Crowd": {
+      "mobility": "fixed",
+      "role": "wide_stage",
+      "framing_notes": "Wide stage & hall view from behind band",
+      "quality_score": 0.538,
+      "excluded": false
+    },
+    "03_VIDEO_CAMERAS/iphone cameras/GILBERT iPhone": {
+      "mobility": "fixed",
+      "role": "drums_bass",
+      "framing_notes": "Overhead top-down view of drum kit",
+      "quality_score": 0.654,
+      "excluded": false
+    },
+    "03_VIDEO_CAMERAS/iphone cameras/LUCA iPhone": {
+      "mobility": "fixed",
+      "role": "solo_tight",
+      "framing_notes": "Stage camera angle",
+      "quality_score": 0.507,
+      "excluded": false
+    },
+    "03_VIDEO_CAMERAS/iphone cameras/ROBIN iPhone": {
+      "mobility": "fixed",
+      "role": "exclude",
+      "framing_notes": "Excluded: sideways 90\u00b0 rotated portrait video",
+      "quality_score": 0.469,
+      "excluded": true
+    },
+    "03_VIDEO_CAMERAS/iphone cameras/WILL iPhone": {
+      "mobility": "fixed",
+      "role": "piano_keys",
+      "framing_notes": "Close-up of pianist hands on upright piano",
+      "quality_score": 0.56,
+      "excluded": false
+    },
+    "03_VIDEO_CAMERAS/MAX Osmo": {
+      "mobility": "roving",
+      "default_role": "broll_roaming",
+      "classify_per_track": true,
+      "excluded": false
+    }
+  }
+}

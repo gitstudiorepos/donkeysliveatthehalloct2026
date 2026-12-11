@@ -1,0 +1,24 @@
+{
+  "job_id": "tvAutumn1796756061",
+  "resolution": "1080p",
+  "creative_cfg": {
+    "creative_style": "jazz_club_classic",
+    "pacing": "auto",
+    "creative_notes": "",
+    "lower_thirds": true,
+    "eyebrow": "donkeysliveatthehalloct2026 \u2014 06-Autumn-Leaves"
+  },
+  "tracks": [
+    {
+      "index": 1,
+      "track_slug": "06-autumn-leaves",
+      "title": "06-Autumn-Leaves",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/01_06_autumn_leaves.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/01_06_autumn_leaves.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/thumbnails/01_06_autumn_leaves_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 352.0,
+      "resumed_from_cache": false
+    }
+  ]
+}
