@@ -19,9 +19,18 @@
 ## Detected Song / Chapter Markers
 - No chapter markers detected
 
-## Deliverables Landed (7 file(s))
+## Deliverables Landed (16 file(s))
 - `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/track_videos_manifest.json`
 - `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/YOUTUBE_UPLOAD_KIT.md`
+- `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/nle_timelines/donkeysliveatthehalloct2026_06_Autumn_Leaves_FCP.fcpxml`
+- `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/nle_timelines/donkeysliveatthehalloct2026_06_Autumn_Leaves_Timeline.otio`
+- `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/nle_timelines/donkeysliveatthehalloct2026_06_Autumn_Leaves_RoughCut_06_autumn_leaves.otio`
+- `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/nle_timelines/donkeysliveatthehalloct2026_06_Autumn_Leaves_Markers.edl`
+- `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/nle_timelines/build_resolve_project.py`
+- `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/nle_timelines/prepare_nle_paths.py`
+- `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/nle_timelines/prepare_nle_paths.command`
+- `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/nle_timelines/EDITING_PLAYBOOK.md`
+- `05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos/nle_timelines/.gitignore`
 - `.autotube/camera_rig.json`
 - `.autotube/sync_map.json`
 - `.autotube/jobs/job_tvautumn17/job_manifest.json`
