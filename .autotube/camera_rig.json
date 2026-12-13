@@ -19,7 +19,7 @@
       "mobility": "fixed",
       "role": "horns",
       "framing_notes": "Warm medium-wide of horn frontline & double bass",
-      "quality_score": 0.493,
+      "quality_score": 0.462,
       "excluded": false
     },
     "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Wide": {
@@ -27,28 +27,46 @@
       "role": "exclude",
       "framing_notes": "Excluded: 360\u00b0 facing back wall / projector screen",
       "quality_score": 0.459,
-      "excluded": true
+      "excluded": true,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0,
+      "hfov": 88.0
     },
     "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Horns": {
       "mobility": "fixed",
       "role": "exclude",
       "framing_notes": "Excluded: 360\u00b0 facing blank projector screen",
       "quality_score": 0.428,
-      "excluded": true
+      "excluded": true,
+      "yaw": -28.0,
+      "pitch": 2.0,
+      "roll": 0.0,
+      "hfov": 52.0
     },
     "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Rhythm": {
       "mobility": "fixed",
       "role": "exclude",
       "framing_notes": "Excluded: 360\u00b0 facing exit sign & double doors",
       "quality_score": 0.452,
-      "excluded": true
+      "excluded": true,
+      "yaw": 26.0,
+      "pitch": -2.0,
+      "roll": 0.0,
+      "hfov": 56.0
     },
     "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Stage_Crowd": {
       "mobility": "fixed",
       "role": "wide_stage",
       "framing_notes": "Wide stage & hall view from behind band",
       "quality_score": 0.538,
-      "excluded": false
+      "excluded": false,
+      "max_share": 0.18,
+      "yaw": -170.0,
+      "pitch": -20.0,
+      "roll": 0.0,
+      "hfov": 60.0,
+      "motion_mode": "pan_sweep"
     },
     "03_VIDEO_CAMERAS/iphone cameras/GILBERT iPhone": {
       "mobility": "fixed",
@@ -80,7 +98,7 @@
     },
     "03_VIDEO_CAMERAS/MAX Osmo": {
       "mobility": "roving",
-      "default_role": "broll_roaming",
+      "default_role": "wide_stage",
       "classify_per_track": true,
       "excluded": false
     }
