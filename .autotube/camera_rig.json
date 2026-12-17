@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_by_job_id": "tvAutumn1796756061",
+  "updated_by_job_id": "qouGEVWYuLWfBId7ZlqX",
   "cameras": {
     "03_VIDEO_CAMERAS/ARLO Canon": {
       "mobility": "fixed",
@@ -31,7 +31,8 @@
       "yaw": 0.0,
       "pitch": 0.0,
       "roll": 0.0,
-      "hfov": 88.0
+      "hfov": 88.0,
+      "motion_mode": "auto"
     },
     "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Horns": {
       "mobility": "fixed",
@@ -42,7 +43,8 @@
       "yaw": -28.0,
       "pitch": 2.0,
       "roll": 0.0,
-      "hfov": 52.0
+      "hfov": 52.0,
+      "motion_mode": "auto"
     },
     "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Rhythm": {
       "mobility": "fixed",
@@ -53,7 +55,8 @@
       "yaw": 26.0,
       "pitch": -2.0,
       "roll": 0.0,
-      "hfov": 56.0
+      "hfov": 56.0,
+      "motion_mode": "auto"
     },
     "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Stage_Crowd": {
       "mobility": "fixed",
@@ -100,8 +103,15 @@
     },
     "03_VIDEO_CAMERAS/MAX Osmo": {
       "mobility": "roving",
-      "default_role": "wide_stage",
+      "default_role": "broll_roaming",
       "classify_per_track": true,
+      "excluded": false
+    },
+    "05_EXPORTS_AND_CUTS/02_Track_Videos/job_FNaCEggx7M_track_videos": {
+      "mobility": "fixed",
+      "role": "solo_tight",
+      "framing_notes": "Stage camera angle",
+      "quality_score": 0.446,
       "excluded": false
     }
   }

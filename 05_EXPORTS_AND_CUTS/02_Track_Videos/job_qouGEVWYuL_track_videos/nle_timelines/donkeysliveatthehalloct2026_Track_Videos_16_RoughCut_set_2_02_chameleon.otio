@@ -1,0 +1,1135 @@
+{
+  "OTIO_SCHEMA": "Timeline.1",
+  "name": "donkeysliveatthehalloct2026 \u2014 Track Videos (16) - Set 2 - 02 - Chameleon",
+  "tracks": {
+    "OTIO_SCHEMA": "Stack.1",
+    "name": "tracks",
+    "children": [
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "name": "Set 2 - 02 - Chameleon",
+        "kind": "Video",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "insta8k360_20261017_190952_006_009 - Stage_Crowd",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 114568.657
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 266.733
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 175740.824
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A55_V4"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7637",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 2675.242
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 263.736
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7637.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 60345.94
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A3"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "WILL iPhone_IMG_0007",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 3460.456
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 224.775
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/WILL iPhone/IMG_0007.mov",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 61159.089
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A66"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "PETER Canon_0J6A0879",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 3502.684
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 220.279
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0879.MOV",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 36328.964
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A52"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7637",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 3384.033
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 218.781
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7637.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 60345.94
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A3"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "WILL iPhone_IMG_0007",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 4124.292
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 226.273
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/WILL iPhone/IMG_0007.mov",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 61159.089
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A66"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "insta8k360_20261017_190952_006_009 - Stage_Crowd",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 115989.235
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 230.769
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 175740.824
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A55_V4"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "WILL iPhone_IMG_0007",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 4581.334
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 226.273
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/WILL iPhone/IMG_0007.mov",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 61159.089
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A66"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7637",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 4286.13
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 224.775
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7637.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 60345.94
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A3"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "PETER Canon_0J6A0879",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 4849.835
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 227.772
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0879.MOV",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 36328.964
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A52"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "WILL iPhone_IMG_0007",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 5260.155
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 229.271
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/WILL iPhone/IMG_0007.mov",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 61159.089
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A66"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "PETER Canon_0J6A0879",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 5306.878
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 230.769
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0879.MOV",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 36328.964
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A52"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "WILL iPhone_IMG_0007",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 5720.194
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 229.271
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/WILL iPhone/IMG_0007.mov",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 61159.089
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A66"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "insta8k360_20261017_190952_006_009 - Stage_Crowd",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 117588.134
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 224.775
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 175740.824
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A55_V4"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "WILL iPhone_IMG_0007",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6174.24
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 227.772
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/WILL iPhone/IMG_0007.mov",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 61159.089
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A66"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "PETER Canon_0J6A0879",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6219.464
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 232.267
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0879.MOV",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 36328.964
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A52"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7637",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6112.801
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 229.271
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7637.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 60345.94
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A3"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "PETER Canon_0J6A0879",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6681.002
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 232.267
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0879.MOV",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 36328.964
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A52"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "insta8k360_20261017_190952_006_009 - Stage_Crowd",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 118734.487
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 223.276
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 175740.824
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A55_V4"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "PETER Canon_0J6A0879",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 7136.546
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 230.769
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0879.MOV",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 36328.964
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A52"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7637",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 7028.385
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 230.769
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7637.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 60345.94
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A3"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "PETER Canon_0J6A0879",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 7598.084
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 233.766
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0879.MOV",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 36328.964
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A52"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "WILL iPhone_IMG_0007",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 8014.398
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 220.279
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/WILL iPhone/IMG_0007.mov",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 61159.089
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A66"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "PETER Canon_0J6A0879",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 8052.13
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 215.784
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0879.MOV",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 36328.964
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A52"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "insta8k360_20261017_190952_006_009 - Stage_Crowd",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 120089.131
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 227.772
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 175740.824
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A55_V4"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "PETER Canon_0J6A0879",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 8495.686
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 227.772
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0879.MOV",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 36328.964
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A52"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "WILL iPhone_IMG_0007",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 8906.005
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 223.276
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/WILL iPhone/IMG_0007.mov",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 61159.089
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A66"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7637",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 8607.804
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 218.781
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7637.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 60345.94
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A3"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "insta8k360_20261017_190952_006_009 - Stage_Crowd",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 120986.732
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 115.384
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 175740.824
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A55_V4"
+            }
+          }
+        ]
+      },
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "name": "Master Audio",
+        "kind": "Audio",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "Master Audio",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 0.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6533.46
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/mnt/disks/nvme/autotube/work/_tv_stage/tracks_audio/01_01_intro_milestones_src.wav",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 6533.46
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "generated_by": "autoTube",
+    "cut_name": "Set 2 - 02 - Chameleon"
+  }
+}
