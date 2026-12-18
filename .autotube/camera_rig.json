@@ -82,10 +82,14 @@
     "03_VIDEO_CAMERAS/iphone cameras/ROBIN iPhone": {
       "mobility": "fixed",
       "role": "wide_stage",
-      "framing_notes": "Wide stage & full band view from house left (rotation metadata ignored)",
+      "framing_notes": "Wide stage & full band view from house left (cropped, Apple Log graded, rotation ignored)",
       "quality_score": 0.65,
       "excluded": false,
-      "rotation_override": "ignore"
+      "rotation_override": "ignore",
+      "color_grade": "apple_log_warm",
+      "crop_zoom": 1.45,
+      "crop_x": 0.85,
+      "crop_y": 0.92
     },
     "03_VIDEO_CAMERAS/iphone cameras/WILL iPhone": {
       "mobility": "fixed",
@@ -107,6 +111,17 @@
       "framing_notes": "Stage camera angle",
       "quality_score": 0.446,
       "excluded": false
+    },
+    "03_VIDEO_CAMERAS/iphone cameras/LUCA iPhone": {
+      "mobility": "fixed",
+      "role": "wide_stage",
+      "framing_notes": "Wide back-of-hall stage & audience view (cropped & Apple Log graded)",
+      "quality_score": 0.62,
+      "excluded": false,
+      "color_grade": "apple_log_warm",
+      "crop_zoom": 1.75,
+      "crop_x": 0.14,
+      "crop_y": 0.35
     }
   }
 }
