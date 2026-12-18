@@ -79,19 +79,13 @@
       "excluded": false,
       "color_grade": "moody_amber"
     },
-    "03_VIDEO_CAMERAS/iphone cameras/LUCA iPhone": {
-      "mobility": "fixed",
-      "role": "solo_tight",
-      "framing_notes": "Stage camera angle",
-      "quality_score": 0.507,
-      "excluded": false
-    },
     "03_VIDEO_CAMERAS/iphone cameras/ROBIN iPhone": {
       "mobility": "fixed",
-      "role": "exclude",
-      "framing_notes": "Excluded: sideways 90\u00b0 rotated portrait video",
-      "quality_score": 0.469,
-      "excluded": true
+      "role": "wide_stage",
+      "framing_notes": "Wide stage & full band view from house left (rotation metadata ignored)",
+      "quality_score": 0.65,
+      "excluded": false,
+      "rotation_override": "ignore"
     },
     "03_VIDEO_CAMERAS/iphone cameras/WILL iPhone": {
       "mobility": "fixed",
