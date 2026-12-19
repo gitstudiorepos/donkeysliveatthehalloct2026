@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_by_job_id": "qouGEVWYuLWfBId7ZlqX",
+  "updated_by_job_id": "tUuBcQiCk5Inky5eCDr7",
   "cameras": {
     "03_VIDEO_CAMERAS/ARLO Canon": {
       "mobility": "fixed",
@@ -36,8 +36,8 @@
       "framing_notes": "Wide stage & full band view from house left (cropped, Apple Log graded, rotation ignored)",
       "quality_score": 0.65,
       "excluded": false,
-      "rotation_override": "ignore",
       "color_grade": "apple_log_warm",
+      "rotation_override": "ignore",
       "crop_zoom": 1.45,
       "crop_x": 0.85,
       "crop_y": 0.92
@@ -52,7 +52,7 @@
     },
     "03_VIDEO_CAMERAS/MAX Osmo": {
       "mobility": "roving",
-      "default_role": "broll_roaming",
+      "default_role": "drums_bass",
       "classify_per_track": true,
       "excluded": false
     },
@@ -73,6 +73,156 @@
       "crop_zoom": 1.75,
       "crop_x": 0.14,
       "crop_y": 0.35
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Audience_Left": {
+      "mobility": "fixed",
+      "role": "audience",
+      "framing_notes": "View of the audience on the left side of the room.",
+      "quality_score": 0.72,
+      "excluded": false,
+      "yaw": -150.0,
+      "pitch": -10.0,
+      "roll": 0.0,
+      "hfov": 60.0,
+      "motion_mode": "auto",
+      "landmarks_discovered": true,
+      "dead_zones": [
+        {
+          "yaw_min": -70.0,
+          "yaw_max": -10.0,
+          "reason": "Large projector screen and blank wall"
+        },
+        {
+          "yaw_min": 60.0,
+          "yaw_max": 100.0,
+          "reason": "Blank wall with sound panels and equipment"
+        }
+      ]
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Horns_Player": {
+      "mobility": "fixed",
+      "role": "horns",
+      "framing_notes": "Musician playing a brass instrument with sheet music.",
+      "quality_score": 0.72,
+      "excluded": false,
+      "yaw": -125.0,
+      "pitch": -10.0,
+      "roll": 0.0,
+      "hfov": 40.0,
+      "motion_mode": "auto",
+      "landmarks_discovered": true,
+      "dead_zones": [
+        {
+          "yaw_min": -70.0,
+          "yaw_max": -10.0,
+          "reason": "Large projector screen and blank wall"
+        },
+        {
+          "yaw_min": 60.0,
+          "yaw_max": 100.0,
+          "reason": "Blank wall with sound panels and equipment"
+        }
+      ]
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Keyboard_Player_Red": {
+      "mobility": "fixed",
+      "role": "piano_keys",
+      "framing_notes": "Musician playing a red keyboard/piano.",
+      "quality_score": 0.72,
+      "excluded": false,
+      "yaw": -90.0,
+      "pitch": -10.0,
+      "roll": 0.0,
+      "hfov": 50.0,
+      "motion_mode": "auto",
+      "landmarks_discovered": true,
+      "dead_zones": [
+        {
+          "yaw_min": -70.0,
+          "yaw_max": -10.0,
+          "reason": "Large projector screen and blank wall"
+        },
+        {
+          "yaw_min": 60.0,
+          "yaw_max": 100.0,
+          "reason": "Blank wall with sound panels and equipment"
+        }
+      ]
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Drummer": {
+      "mobility": "fixed",
+      "role": "drums_bass",
+      "framing_notes": "Drummer actively playing the drum kit.",
+      "quality_score": 0.72,
+      "excluded": false,
+      "yaw": 30.0,
+      "pitch": -10.0,
+      "roll": 0.0,
+      "hfov": 60.0,
+      "motion_mode": "auto",
+      "landmarks_discovered": true,
+      "dead_zones": [
+        {
+          "yaw_min": -70.0,
+          "yaw_max": -10.0,
+          "reason": "Large projector screen and blank wall"
+        },
+        {
+          "yaw_min": 60.0,
+          "yaw_max": 100.0,
+          "reason": "Blank wall with sound panels and equipment"
+        }
+      ]
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Keyboard_Player_Black": {
+      "mobility": "fixed",
+      "role": "piano_keys",
+      "framing_notes": "Musician playing a black keyboard with multiple tiers.",
+      "quality_score": 0.72,
+      "excluded": false,
+      "yaw": 130.0,
+      "pitch": -10.0,
+      "roll": 0.0,
+      "hfov": 60.0,
+      "motion_mode": "auto",
+      "landmarks_discovered": true,
+      "dead_zones": [
+        {
+          "yaw_min": -70.0,
+          "yaw_max": -10.0,
+          "reason": "Large projector screen and blank wall"
+        },
+        {
+          "yaw_min": 60.0,
+          "yaw_max": 100.0,
+          "reason": "Blank wall with sound panels and equipment"
+        }
+      ]
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Band_Wide_Stage": {
+      "mobility": "fixed",
+      "role": "wide_stage",
+      "framing_notes": "Wide shot of the central stage area including drums and keyboards.",
+      "quality_score": 0.72,
+      "excluded": false,
+      "yaw": 0.0,
+      "pitch": -10.0,
+      "roll": 0.0,
+      "hfov": 95.0,
+      "motion_mode": "auto",
+      "landmarks_discovered": true,
+      "dead_zones": [
+        {
+          "yaw_min": -70.0,
+          "yaw_max": -10.0,
+          "reason": "Large projector screen and blank wall"
+        },
+        {
+          "yaw_min": 60.0,
+          "yaw_max": 100.0,
+          "reason": "Blank wall with sound panels and equipment"
+        }
+      ]
     }
   }
 }
