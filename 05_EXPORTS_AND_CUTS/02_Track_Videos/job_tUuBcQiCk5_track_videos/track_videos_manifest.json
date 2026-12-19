@@ -1,0 +1,192 @@
+{
+  "job_id": "tUuBcQiCk5Inky5eCDr7",
+  "resolution": "1080p",
+  "creative_cfg": {
+    "creative_style": "jazz_club_classic",
+    "pacing": "auto",
+    "creative_notes": "",
+    "lower_thirds": true,
+    "eyebrow": "donkeysliveatthehalloct2026 \u2014 Track Videos (16)",
+    "max_360_combined_share": 0.3
+  },
+  "canonical_tracks_dir": null,
+  "tracks": [
+    {
+      "index": 1,
+      "track_slug": "01-intro-milestones",
+      "title": "01-Intro & Milestones",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/01_01_intro_milestones.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/01_01_intro_milestones.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/01_01_intro_milestones_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 226.0,
+      "resumed_from_cache": true
+    },
+    {
+      "index": 2,
+      "track_slug": "02-four",
+      "title": "02-Four",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/02_02_four.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/02_02_four.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/02_02_four_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 185.0,
+      "resumed_from_cache": true
+    },
+    {
+      "index": 3,
+      "track_slug": "03-donkification",
+      "title": "03-Donkification",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/03_03_donkification.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/03_03_donkification.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/03_03_donkification_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 171.0,
+      "resumed_from_cache": true
+    },
+    {
+      "index": 4,
+      "track_slug": "04-a-night-in-tunisia",
+      "title": "04-A Night in Tunisia",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/04_04_a_night_in_tunisia.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/04_04_a_night_in_tunisia.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/04_04_a_night_in_tunisia_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 258.0,
+      "resumed_from_cache": true
+    },
+    {
+      "index": 5,
+      "track_slug": "05-yardbird-suite",
+      "title": "05-Yardbird Suite",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/05_05_yardbird_suite.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/05_05_yardbird_suite.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/05_05_yardbird_suite_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 246.0,
+      "resumed_from_cache": true
+    },
+    {
+      "index": 6,
+      "track_slug": "06-autumn-leaves",
+      "title": "06-Autumn-Leaves",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/06_06_autumn_leaves.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/06_06_autumn_leaves.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/06_06_autumn_leaves_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 352.0,
+      "resumed_from_cache": true
+    },
+    {
+      "index": 7,
+      "track_slug": "07-miss-magic",
+      "title": "07-Miss-Magic",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/07_07_miss_magic.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/07_07_miss_magic.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/07_07_miss_magic_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 150.0,
+      "resumed_from_cache": true
+    },
+    {
+      "index": 8,
+      "track_slug": "08-take-five",
+      "title": "08-Take-Five",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/08_08_take_five.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/08_08_take_five.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/08_08_take_five_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 509.0,
+      "resumed_from_cache": true
+    },
+    {
+      "index": 9,
+      "track_slug": "set2-01-strange-donkey",
+      "title": "Set 2 - 01 - Strange Donkey",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/09_set2_01_strange_donkey.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/09_set2_01_strange_donkey.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/09_set2_01_strange_donkey_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 278.0,
+      "resumed_from_cache": true
+    },
+    {
+      "index": 10,
+      "track_slug": "set-2-02-chameleon",
+      "title": "Set 2 - 02 - Chameleon",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/10_set_2_02_chameleon.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/10_set_2_02_chameleon.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/10_set_2_02_chameleon_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 218.0,
+      "resumed_from_cache": false
+    },
+    {
+      "index": 11,
+      "track_slug": "set-2-03-where-pathways-meet",
+      "title": "Set 2 - 03 - Where Pathways Meet",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/11_set_2_03_where_pathways_meet.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/11_set_2_03_where_pathways_meet.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/11_set_2_03_where_pathways_meet_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 196.0,
+      "resumed_from_cache": false
+    },
+    {
+      "index": 12,
+      "track_slug": "set-2-04-ududududud",
+      "title": "Set 2 - 04 - Ududududud",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/12_set_2_04_ududududud.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/12_set_2_04_ududududud.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/12_set_2_04_ududududud_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 209.0,
+      "resumed_from_cache": false
+    },
+    {
+      "index": 13,
+      "track_slug": "set-2-05-watermelon-man",
+      "title": "Set 2 - 05 - Watermelon Man",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/13_set_2_05_watermelon_man.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/13_set_2_05_watermelon_man.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/13_set_2_05_watermelon_man_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 185.0,
+      "resumed_from_cache": false
+    },
+    {
+      "index": 14,
+      "track_slug": "set-2-06-fully-donkified",
+      "title": "Set 2 - 06 - Fully Donkified",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/14_set_2_06_fully_donkified.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/14_set_2_06_fully_donkified.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/14_set_2_06_fully_donkified_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 152.0,
+      "resumed_from_cache": false
+    },
+    {
+      "index": 15,
+      "track_slug": "set-2-07-mr-pc",
+      "title": "Set 2 - 07 - Mr PC",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/15_set_2_07_mr_pc.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/15_set_2_07_mr_pc.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/15_set_2_07_mr_pc_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 190.0,
+      "resumed_from_cache": false
+    },
+    {
+      "index": 16,
+      "track_slug": "set-2-08-all-of-me",
+      "title": "Set 2 - 08 - All of Me",
+      "video_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/16_set_2_08_all_of_me.mp4",
+      "video_rel_path": "05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/16_set_2_08_all_of_me.mp4",
+      "thumb_path": "/mnt/disks/nvme/autotube/work/05_EXPORTS_AND_CUTS/02_Track_Videos/job_tUuBcQiCk5_track_videos/thumbnails/16_set_2_08_all_of_me_thumb.jpg",
+      "web_1080p_path": null,
+      "duration_sec": 235.0,
+      "resumed_from_cache": false
+    }
+  ],
+  "sync_audit": []
+}
