@@ -1,0 +1,1098 @@
+{
+  "OTIO_SCHEMA": "Timeline.1",
+  "name": "donkeysliveatthehalloct2026 \u2014 Track Videos (16) - Set 2 - 04 - Ududududud",
+  "tracks": {
+    "OTIO_SCHEMA": "Stack.1",
+    "name": "tracks",
+    "children": [
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "name": "Set 2 - 04 - Ududududud",
+        "kind": "Video",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 571.594
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 254.745
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 826.339
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 223.276
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 1049.615
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 265.235
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 1314.85
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 230.769
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 1545.619
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 221.778
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 1767.397
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 214.285
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 1981.682
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 227.772
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 2209.454
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 221.778
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 2431.232
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 227.772
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 2659.004
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 226.273
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 2885.278
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 224.775
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 3110.053
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 235.264
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 3345.317
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 220.28
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 3565.597
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 218.781
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 3784.378
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 224.775
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 4009.153
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 227.772
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 4236.925
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 221.778
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 4458.703
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 217.282
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 4675.985
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 218.781
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 4894.766
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 227.772
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 5122.538
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 218.781
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 5341.319
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 230.769
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 5572.088
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 229.271
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 5801.359
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 224.775
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6026.134
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 224.775
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6250.909
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 226.274
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6477.182
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 233.766
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "ARLO Canon_5W0A7636",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6710.948
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 124.376
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 68142.932
+                }
+              }
+            },
+            "metadata": {
+              "angle_id": "A2"
+            }
+          }
+        ]
+      },
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "name": "Master Audio",
+        "kind": "Audio",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.1",
+            "name": "Master Audio",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 0.0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 29.97,
+                "value": 6263.73
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file://__REPO_ROOT__/mnt/disks/nvme/autotube/work/_tv_stage/tracks_audio/01_01_intro_milestones_src.wav",
+              "available_range": {
+                "OTIO_SCHEMA": "TimeRange.1",
+                "start_time": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 0.0
+                },
+                "duration": {
+                  "OTIO_SCHEMA": "RationalTime.1",
+                  "rate": 29.97,
+                  "value": 6263.73
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "generated_by": "autoTube",
+    "cut_name": "Set 2 - 04 - Ududududud"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_by_job_id": "tUuBcQiCk5Inky5eCDr7",
+  "updated_by_job_id": "TNrq3JfHYri40F1w0d6X",
   "cameras": {
     "03_VIDEO_CAMERAS/ARLO Canon": {
       "mobility": "fixed",
@@ -52,7 +52,7 @@
     },
     "03_VIDEO_CAMERAS/MAX Osmo": {
       "mobility": "roving",
-      "default_role": "drums_bass",
+      "default_role": "piano_keys",
       "classify_per_track": true,
       "excluded": false
     },
@@ -77,35 +77,10 @@
     "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Audience_Left": {
       "mobility": "fixed",
       "role": "audience",
-      "framing_notes": "View of the audience on the left side of the room.",
+      "framing_notes": "Audience members from the left side of the hall.",
       "quality_score": 0.72,
       "excluded": false,
-      "yaw": -150.0,
-      "pitch": -10.0,
-      "roll": 0.0,
-      "hfov": 60.0,
-      "motion_mode": "auto",
-      "landmarks_discovered": true,
-      "dead_zones": [
-        {
-          "yaw_min": -70.0,
-          "yaw_max": -10.0,
-          "reason": "Large projector screen and blank wall"
-        },
-        {
-          "yaw_min": 60.0,
-          "yaw_max": 100.0,
-          "reason": "Blank wall with sound panels and equipment"
-        }
-      ]
-    },
-    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Horns_Player": {
-      "mobility": "fixed",
-      "role": "horns",
-      "framing_notes": "Musician playing a brass instrument with sheet music.",
-      "quality_score": 0.72,
-      "excluded": false,
-      "yaw": -125.0,
+      "yaw": -165.0,
       "pitch": -10.0,
       "roll": 0.0,
       "hfov": 40.0,
@@ -114,113 +89,163 @@
       "dead_zones": [
         {
           "yaw_min": -70.0,
-          "yaw_max": -10.0,
-          "reason": "Large projector screen and blank wall"
+          "yaw_max": -30.0,
+          "reason": "Projector screen with some light spill, not a primary subject."
+        },
+        {
+          "yaw_min": -20.0,
+          "yaw_max": 0.0,
+          "reason": "Blank wall and exit sign."
         },
         {
           "yaw_min": 60.0,
           "yaw_max": 100.0,
-          "reason": "Blank wall with sound panels and equipment"
+          "reason": "Sound baffling panels and blank wall."
+        },
+        {
+          "yaw_min": 150.0,
+          "yaw_max": 180.0,
+          "reason": "Equipment, cables, and back wall."
         }
       ]
     },
-    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Keyboard_Player_Red": {
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Horns_Player": {
+      "mobility": "fixed",
+      "role": "horns",
+      "framing_notes": "Musician playing a brass instrument.",
+      "quality_score": 0.72,
+      "excluded": false,
+      "yaw": -130.0,
+      "pitch": -10.0,
+      "roll": 0.0,
+      "hfov": 40.0,
+      "motion_mode": "auto",
+      "landmarks_discovered": true,
+      "dead_zones": [
+        {
+          "yaw_min": -70.0,
+          "yaw_max": -30.0,
+          "reason": "Projector screen with some light spill, not a primary subject."
+        },
+        {
+          "yaw_min": -20.0,
+          "yaw_max": 0.0,
+          "reason": "Blank wall and exit sign."
+        },
+        {
+          "yaw_min": 60.0,
+          "yaw_max": 100.0,
+          "reason": "Sound baffling panels and blank wall."
+        },
+        {
+          "yaw_min": 150.0,
+          "yaw_max": 180.0,
+          "reason": "Equipment, cables, and back wall."
+        }
+      ]
+    },
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Keyboard_Player_Red_Piano": {
       "mobility": "fixed",
       "role": "piano_keys",
-      "framing_notes": "Musician playing a red keyboard/piano.",
+      "framing_notes": "Keyboard player at a red piano, with decorative tree.",
       "quality_score": 0.72,
       "excluded": false,
       "yaw": -90.0,
       "pitch": -10.0,
       "roll": 0.0,
-      "hfov": 50.0,
+      "hfov": 45.0,
       "motion_mode": "auto",
       "landmarks_discovered": true,
       "dead_zones": [
         {
           "yaw_min": -70.0,
-          "yaw_max": -10.0,
-          "reason": "Large projector screen and blank wall"
+          "yaw_max": -30.0,
+          "reason": "Projector screen with some light spill, not a primary subject."
+        },
+        {
+          "yaw_min": -20.0,
+          "yaw_max": 0.0,
+          "reason": "Blank wall and exit sign."
         },
         {
           "yaw_min": 60.0,
           "yaw_max": 100.0,
-          "reason": "Blank wall with sound panels and equipment"
+          "reason": "Sound baffling panels and blank wall."
+        },
+        {
+          "yaw_min": 150.0,
+          "yaw_max": 180.0,
+          "reason": "Equipment, cables, and back wall."
         }
       ]
     },
-    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Drummer": {
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Drums_Player": {
       "mobility": "fixed",
       "role": "drums_bass",
-      "framing_notes": "Drummer actively playing the drum kit.",
+      "framing_notes": "Drummer in action, good view of the kit.",
       "quality_score": 0.72,
       "excluded": false,
       "yaw": 30.0,
       "pitch": -10.0,
       "roll": 0.0,
-      "hfov": 60.0,
+      "hfov": 45.0,
       "motion_mode": "auto",
       "landmarks_discovered": true,
       "dead_zones": [
         {
           "yaw_min": -70.0,
-          "yaw_max": -10.0,
-          "reason": "Large projector screen and blank wall"
+          "yaw_max": -30.0,
+          "reason": "Projector screen with some light spill, not a primary subject."
+        },
+        {
+          "yaw_min": -20.0,
+          "yaw_max": 0.0,
+          "reason": "Blank wall and exit sign."
         },
         {
           "yaw_min": 60.0,
           "yaw_max": 100.0,
-          "reason": "Blank wall with sound panels and equipment"
+          "reason": "Sound baffling panels and blank wall."
+        },
+        {
+          "yaw_min": 150.0,
+          "yaw_max": 180.0,
+          "reason": "Equipment, cables, and back wall."
         }
       ]
     },
-    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Keyboard_Player_Black": {
+    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Keyboard_Player_Right": {
       "mobility": "fixed",
       "role": "piano_keys",
-      "framing_notes": "Musician playing a black keyboard with multiple tiers.",
+      "framing_notes": "Second keyboard player with multiple keyboards.",
       "quality_score": 0.72,
       "excluded": false,
       "yaw": 130.0,
       "pitch": -10.0,
       "roll": 0.0,
-      "hfov": 60.0,
+      "hfov": 40.0,
       "motion_mode": "auto",
       "landmarks_discovered": true,
       "dead_zones": [
         {
           "yaw_min": -70.0,
-          "yaw_max": -10.0,
-          "reason": "Large projector screen and blank wall"
+          "yaw_max": -30.0,
+          "reason": "Projector screen with some light spill, not a primary subject."
+        },
+        {
+          "yaw_min": -20.0,
+          "yaw_max": 0.0,
+          "reason": "Blank wall and exit sign."
         },
         {
           "yaw_min": 60.0,
           "yaw_max": 100.0,
-          "reason": "Blank wall with sound panels and equipment"
-        }
-      ]
-    },
-    "03_VIDEO_CAMERAS/PETER Insta/insta8k360#Band_Wide_Stage": {
-      "mobility": "fixed",
-      "role": "wide_stage",
-      "framing_notes": "Wide shot of the central stage area including drums and keyboards.",
-      "quality_score": 0.72,
-      "excluded": false,
-      "yaw": 0.0,
-      "pitch": -10.0,
-      "roll": 0.0,
-      "hfov": 95.0,
-      "motion_mode": "auto",
-      "landmarks_discovered": true,
-      "dead_zones": [
-        {
-          "yaw_min": -70.0,
-          "yaw_max": -10.0,
-          "reason": "Large projector screen and blank wall"
+          "reason": "Sound baffling panels and blank wall."
         },
         {
-          "yaw_min": 60.0,
-          "yaw_max": 100.0,
-          "reason": "Blank wall with sound panels and equipment"
+          "yaw_min": 150.0,
+          "yaw_max": 180.0,
+          "reason": "Equipment, cables, and back wall."
         }
       ]
     }

@@ -1,0 +1,2197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.11">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080p30" frameDuration="1001/30000s" width="1920" height="1080"/>
+    <asset id="r3" name="ARLO Canon_5W0A7636" start="0s" duration="68211143/30000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/ARLO Canon/5W0A7636.MP4"/>
+    </asset>
+    <asset id="r4" name="PETER Canon_0J6A0877" start="0s" duration="22919897/15000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0877.MOV"/>
+    </asset>
+    <asset id="r5" name="PETER Canon_0J6A0878" start="0s" duration="2655653/3750s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Canon/0J6A0878.MOV"/>
+    </asset>
+    <asset id="r6" name="insta8k360_20261017_190952_006_009 - Audience_Left" start="0s" duration="175916741/30000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4"/>
+    </asset>
+    <asset id="r7" name="insta8k360_20261017_190952_006_009 - Horns_Player" start="0s" duration="175916741/30000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4"/>
+    </asset>
+    <asset id="r8" name="insta8k360_20261017_190952_006_009 - Keyboard_Player_Red_Piano" start="0s" duration="175916741/30000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4"/>
+    </asset>
+    <asset id="r9" name="insta8k360_20261017_190952_006_009 - Drums_Player" start="0s" duration="175916741/30000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4"/>
+    </asset>
+    <asset id="r10" name="insta8k360_20261017_190952_006_009 - Keyboard_Player_Right" start="0s" duration="175916741/30000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/PETER Insta/insta8k360/20261017_190952_006_009.mp4"/>
+    </asset>
+    <asset id="r11" name="GILBERT iPhone" start="0s" duration="35536501/6000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/GILBERT iPhone/IMG_0003.mov"/>
+    </asset>
+    <asset id="r12" name="LUCA iPhone_IMG_0005" start="0s" duration="26325299/5000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/LUCA iPhone/IMG_0005.mov"/>
+    </asset>
+    <asset id="r13" name="ROBIN iPhone" start="0s" duration="39116077/5000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/ROBIN iPhone/IMG_0001.mov"/>
+    </asset>
+    <asset id="r14" name="WILL iPhone_IMG_0005" start="0s" duration="20469449/7500s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/iphone cameras/WILL iPhone/IMG_0005.mov"/>
+    </asset>
+    <asset id="r15" name="MAX Osmo_DJI_20261017192725_0309_D" start="0s" duration="307307/30000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/MAX Osmo/DJI_20261017192725_0309_D.MP4"/>
+    </asset>
+    <asset id="r16" name="MAX Osmo_DJI_20261017193535_0317_D" start="0s" duration="637637/30000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/MAX Osmo/DJI_20261017193535_0317_D.MP4"/>
+    </asset>
+    <asset id="r17" name="MAX Osmo_DJI_20261017194851_0325_D" start="0s" duration="833833/30000s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/03_VIDEO_CAMERAS/MAX Osmo/DJI_20261017194851_0325_D.MP4"/>
+    </asset>
+    <asset id="r18" name="Master_Audio" start="0s" duration="49616567/10000s" hasVideo="0" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file://__REPO_ROOT__/mnt/disks/nvme/autotube/work/_tv_stage/tracks_audio/01_01_intro_milestones_src.wav"/>
+    </asset>
+    <media id="r2" name="donkeysliveatthehalloct2026 — Track Videos (16) Multicam">
+      <multicam format="r1" tcStart="0s" tcFormat="NDF">
+        <mc-angle name="ARLO Canon_5W0A7636" angleID="A2">
+          <asset-clip name="ARLO Canon_5W0A7636" ref="r3" offset="0s" start="0s" duration="68211143/30000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="PETER Canon_0J6A0877" angleID="A48">
+          <asset-clip name="PETER Canon_0J6A0877" ref="r4" offset="259259/30000s" start="0s" duration="22919897/15000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="PETER Canon_0J6A0878" angleID="A51">
+          <asset-clip name="PETER Canon_0J6A0878" ref="r5" offset="46173127/30000s" start="0s" duration="2655653/3750s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="insta8k360_20261017_190952_006_009 - Audience_Left" angleID="A55_S1_V1">
+          <asset-clip name="insta8k360_20261017_190952_006_009 - Audience_Left" ref="r6" offset="0s" start="0s" duration="175916741/30000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="insta8k360_20261017_190952_006_009 - Horns_Player" angleID="A55_S1_V2">
+          <asset-clip name="insta8k360_20261017_190952_006_009 - Horns_Player" ref="r7" offset="0s" start="0s" duration="175916741/30000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="insta8k360_20261017_190952_006_009 - Keyboard_Player_Red_Piano" angleID="A55_S1_V3">
+          <asset-clip name="insta8k360_20261017_190952_006_009 - Keyboard_Player_Red_Piano" ref="r8" offset="0s" start="0s" duration="175916741/30000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="insta8k360_20261017_190952_006_009 - Drums_Player" angleID="A55_S1_V4">
+          <asset-clip name="insta8k360_20261017_190952_006_009 - Drums_Player" ref="r9" offset="0s" start="0s" duration="175916741/30000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="insta8k360_20261017_190952_006_009 - Keyboard_Player_Right" angleID="A55_S1_V5">
+          <asset-clip name="insta8k360_20261017_190952_006_009 - Keyboard_Player_Right" ref="r10" offset="0s" start="0s" duration="175916741/30000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="GILBERT iPhone" angleID="A57">
+          <asset-clip name="GILBERT iPhone" ref="r11" offset="0s" start="0s" duration="35536501/6000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="LUCA iPhone_IMG_0005" angleID="A58_S1">
+          <asset-clip name="LUCA iPhone_IMG_0005" ref="r12" offset="0s" start="0s" duration="26325299/5000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="ROBIN iPhone" angleID="A63">
+          <asset-clip name="ROBIN iPhone" ref="r13" offset="0s" start="0s" duration="39116077/5000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="WILL iPhone_IMG_0005" angleID="A65">
+          <asset-clip name="WILL iPhone_IMG_0005" ref="r14" offset="0s" start="0s" duration="20469449/7500s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="MAX Osmo_DJI_20261017192725_0309_D" angleID="B41">
+          <asset-clip name="MAX Osmo_DJI_20261017192725_0309_D" ref="r15" offset="3406403/30000s" start="0s" duration="307307/30000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="MAX Osmo_DJI_20261017193535_0317_D" angleID="B42">
+          <asset-clip name="MAX Osmo_DJI_20261017193535_0317_D" ref="r16" offset="2263261/3750s" start="0s" duration="637637/30000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="MAX Osmo_DJI_20261017194851_0325_D" angleID="B43">
+          <asset-clip name="MAX Osmo_DJI_20261017194851_0325_D" ref="r17" offset="10491481/7500s" start="0s" duration="833833/30000s" format="r1" audioRole="music"/>
+        </mc-angle>
+        <mc-angle name="Master Audio" angleID="AUD_MASTER">
+          <asset-clip name="Master Audio" ref="r18" offset="0s" start="0s" duration="49616567/10000s" audioRole="music"/>
+        </mc-angle>
+      </multicam>
+    </media>
+  </resources>
+  <library>
+    <event name="autoTube - donkeysliveatthehalloct2026 — Track Videos (16)">
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - Multicam Sync">
+        <sequence format="r1" duration="49616567/10000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="donkeysliveatthehalloct2026 — Track Videos (16) Multicam" ref="r2" offset="0s" start="0s" duration="49616567/10000s">
+              <mc-source angleID="A2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - 01-Intro &amp; Milestones">
+        <sequence format="r1" duration="6779773/30000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63" ref="r2" offset="0s" start="0s" duration="253253/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="253253/30000s" start="253253/30000s" duration="259259/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="32032/1875s" start="32032/1875s" duration="19019/2500s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="37037/1500s" start="37037/1500s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="121121/3750s" start="121121/3750s" duration="67067/7500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="103103/2500s" start="103103/2500s" duration="21021/2500s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57" ref="r2" offset="31031/625s" start="31031/625s" duration="21021/2500s">
+              <mc-source angleID="A57" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="29029/500s" start="29029/500s" duration="16016/1875s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A2" ref="r2" offset="499499/7500s" start="499499/7500s" duration="21021/2500s">
+              <mc-source angleID="A2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V4" ref="r2" offset="281281/3750s" start="281281/3750s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="619619/7500s" start="619619/7500s" duration="211211/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="2689687/30000s" start="2689687/30000s" duration="16016/1875s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="981981/10000s" start="981981/10000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="3172169/30000s" start="3172169/30000s" duration="19019/3000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="14014/125s" start="14014/125s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="3590587/30000s" start="3590587/30000s" duration="63063/10000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="236236/1875s" start="236236/1875s" duration="3003/500s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="989989/7500s" start="989989/7500s" duration="187187/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="1382381/10000s" start="1382381/10000s" duration="7007/1200s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="4323319/30000s" start="4323319/30000s" duration="3003/500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="4503499/30000s" start="4503499/30000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="787787/5000s" start="787787/5000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="989989/6000s" start="989989/6000s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="5178173/30000s" start="5178173/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="5404399/30000s" start="5404399/30000s" duration="3003/400s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="703703/3750s" start="703703/3750s" duration="37037/5000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="2925923/15000s" start="2925923/15000s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="1520519/7500s" start="1520519/7500s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A65" ref="r2" offset="1052051/5000s" start="1052051/5000s" duration="1001/120s">
+              <mc-source angleID="A65" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="1640639/7500s" start="1640639/7500s" duration="217217/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - 02-Four">
+        <sequence format="r1" duration="231231/1250s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63" ref="r2" offset="0s" start="0s" duration="16016/1875s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="16016/1875s" start="16016/1875s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="121121/7500s" start="121121/7500s" duration="229229/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="713713/30000s" start="713713/30000s" duration="29029/3750s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="473473/15000s" start="473473/15000s" duration="73073/10000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="97097/2500s" start="97097/2500s" duration="77077/10000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="93093/2000s" start="93093/2000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57" ref="r2" offset="809809/15000s" start="809809/15000s" duration="29029/3750s">
+              <mc-source angleID="A57" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="617617/10000s" start="617617/10000s" duration="11011/1500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A2" ref="r2" offset="2073071/30000s" start="2073071/30000s" duration="113113/15000s">
+              <mc-source angleID="A2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V4" ref="r2" offset="2299297/30000s" start="2299297/30000s" duration="39039/5000s">
+              <mc-source angleID="A55_S1_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="2533531/30000s" start="2533531/30000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A65" ref="r2" offset="459459/5000s" start="459459/5000s" duration="11011/1500s">
+              <mc-source angleID="A65" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="119119/1200s" start="119119/1200s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="533533/5000s" start="533533/5000s" duration="217217/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="683683/6000s" start="683683/6000s" duration="29029/3750s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="3650647/30000s" start="3650647/30000s" duration="29029/3750s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="97097/750s" start="97097/750s" duration="223223/30000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="4107103/30000s" start="4107103/30000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="361361/2500s" start="361361/2500s" duration="217217/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="4553549/30000s" start="4553549/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="298298/1875s" start="298298/1875s" duration="3003/400s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="4997993/30000s" start="4997993/30000s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="653653/3750s" start="653653/3750s" duration="107107/10000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - 03-Donkification">
+        <sequence format="r1" duration="41041/240s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63" ref="r2" offset="0s" start="0s" duration="87087/10000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="87087/10000s" start="87087/10000s" duration="259259/30000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="13013/750s" start="13013/750s" duration="37037/5000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="371371/15000s" start="371371/15000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="961961/30000s" start="961961/30000s" duration="113113/15000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1188187/30000s" start="1188187/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="703703/15000s" start="703703/15000s" duration="19019/2500s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1634633/30000s" start="1634633/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57" ref="r2" offset="31031/500s" start="31031/500s" duration="217217/30000s">
+              <mc-source angleID="A57" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="2079077/30000s" start="2079077/30000s" duration="37037/5000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="2301299/30000s" start="2301299/30000s" duration="39039/5000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="211211/2500s" start="211211/2500s" duration="113113/15000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V4" ref="r2" offset="2761759/30000s" start="2761759/30000s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A2" ref="r2" offset="299299/3000s" start="299299/3000s" duration="19019/2500s">
+              <mc-source angleID="A2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="3220217/30000s" start="3220217/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="287287/2500s" start="287287/2500s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1832831/15000s" start="1832831/15000s" duration="3003/400s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="3890887/30000s" start="3890887/30000s" duration="19019/2500s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="823823/6000s" start="823823/6000s" duration="3003/400s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="217217/1500s" start="217217/1500s" duration="73073/10000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="2281279/15000s" start="2281279/15000s" duration="3003/400s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A65" ref="r2" offset="4787783/30000s" start="4787783/30000s" duration="73073/10000s">
+              <mc-source angleID="A65" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="2503501/15000s" start="2503501/15000s" duration="41041/10000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - 04-A Night in Tunisia">
+        <sequence format="r1" duration="1934933/7500s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63" ref="r2" offset="0s" start="0s" duration="87087/10000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="87087/10000s" start="87087/10000s" duration="21021/2500s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="32032/1875s" start="32032/1875s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57" ref="r2" offset="371371/15000s" start="371371/15000s" duration="3003/400s">
+              <mc-source angleID="A57" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="967967/30000s" start="967967/30000s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A2" ref="r2" offset="199199/5000s" start="199199/5000s" duration="3003/400s">
+              <mc-source angleID="A2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="473473/10000s" start="473473/10000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A65" ref="r2" offset="273273/5000s" start="273273/5000s" duration="229229/30000s">
+              <mc-source angleID="A65" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1868867/30000s" start="1868867/30000s" duration="11011/1500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="2089087/30000s" start="2089087/30000s" duration="3003/400s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V4" ref="r2" offset="289289/3750s" start="289289/3750s" duration="37037/5000s">
+              <mc-source angleID="A55_S1_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1268267/15000s" start="1268267/15000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="921921/10000s" start="921921/10000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="2989987/30000s" start="2989987/30000s" duration="259259/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="541541/5000s" start="541541/5000s" duration="113113/15000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="217217/1875s" start="217217/1875s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="1850849/15000s" start="1850849/15000s" duration="217217/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="979979/7500s" start="979979/7500s" duration="11011/1500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="517517/3750s" start="517517/3750s" duration="37037/5000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V4" ref="r2" offset="2181179/15000s" start="2181179/15000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="286286/1875s" start="286286/1875s" duration="113113/15000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1602601/10000s" start="1602601/10000s" duration="11011/1500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="5028023/30000s" start="5028023/30000s" duration="19019/2500s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="5256251/30000s" start="5256251/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="5482477/30000s" start="5482477/30000s" duration="1001/120s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1910909/10000s" start="1910909/10000s" duration="11011/1500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1488487/7500s" start="1488487/7500s" duration="9009/1250s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57" ref="r2" offset="6169163/30000s" start="6169163/30000s" duration="3003/400s">
+              <mc-source angleID="A57" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="1598597/7500s" start="1598597/7500s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="6623617/30000s" start="6623617/30000s" duration="37037/5000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V4" ref="r2" offset="6845839/30000s" start="6845839/30000s" duration="9009/1250s">
+              <mc-source angleID="A55_S1_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1412411/6000s" start="1412411/6000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="2429427/10000s" start="2429427/10000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="469469/1875s" start="469469/1875s" duration="19019/2500s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - 05-Yardbird Suite">
+        <sequence format="r1" duration="7380373/30000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63" ref="r2" offset="0s" start="0s" duration="89089/10000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="89089/10000s" start="89089/10000s" duration="259259/30000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="263263/15000s" start="263263/15000s" duration="43043/5000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="49049/1875s" start="49049/1875s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="1002001/30000s" start="1002001/30000s" duration="37037/5000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1224223/30000s" start="1224223/30000s" duration="39039/5000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="1458457/30000s" start="1458457/30000s" duration="3003/400s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1682681/30000s" start="1682681/30000s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="633633/10000s" start="633633/10000s" duration="3003/400s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="2125123/30000s" start="2125123/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="1172171/15000s" start="1172171/15000s" duration="73073/10000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="2563561/30000s" start="2563561/30000s" duration="11011/1500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="927927/10000s" start="927927/10000s" duration="217217/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="3001999/30000s" start="3001999/30000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57" ref="r2" offset="269269/2500s" start="269269/2500s" duration="77077/10000s">
+              <mc-source angleID="A57" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1154153/10000s" start="1154153/10000s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A2" ref="r2" offset="919919/7500s" start="919919/7500s" duration="77077/10000s">
+              <mc-source angleID="A2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="3910907/30000s" start="3910907/30000s" duration="37037/5000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A65" ref="r2" offset="86086/625s" start="86086/625s" duration="37037/5000s">
+              <mc-source angleID="A65" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V4" ref="r2" offset="29029/200s" start="29029/200s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="4583579/30000s" start="4583579/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="2401399/15000s" start="2401399/15000s" duration="29029/3750s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="503503/3000s" start="503503/3000s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="5266261/30000s" start="5266261/30000s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="5484479/30000s" start="5484479/30000s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="951951/5000s" start="951951/5000s" duration="223223/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="593593/3000s" start="593593/3000s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="77077/375s" start="77077/375s" duration="37037/5000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="3194191/15000s" start="3194191/15000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="6617611/30000s" start="6617611/30000s" duration="223223/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1368367/6000s" start="1368367/6000s" duration="11011/1500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="1412411/6000s" start="1412411/6000s" duration="53053/5000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - 06-Autumn-Leaves">
+        <sequence format="r1" duration="10559549/30000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63" ref="r2" offset="0s" start="0s" duration="253253/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="253253/30000s" start="253253/30000s" duration="9009/1250s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="469469/30000s" start="469469/30000s" duration="271271/30000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="37037/1500s" start="37037/1500s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="479479/15000s" start="479479/15000s" duration="229229/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1188187/30000s" start="1188187/30000s" duration="29029/3750s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="473473/10000s" start="473473/10000s" duration="21021/2500s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="557557/10000s" start="557557/10000s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="118118/1875s" start="118118/1875s" duration="223223/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="2113111/30000s" start="2113111/30000s" duration="39039/5000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57" ref="r2" offset="469469/6000s" start="469469/6000s" duration="229229/30000s">
+              <mc-source angleID="A57" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="429429/5000s" start="429429/5000s" duration="17017/2000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="943943/10000s" start="943943/10000s" duration="79079/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="511511/5000s" start="511511/5000s" duration="53053/6000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="3334331/30000s" start="3334331/30000s" duration="19019/2500s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="3562559/30000s" start="3562559/30000s" duration="3003/400s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="473473/3750s" start="473473/3750s" duration="223223/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="4011007/30000s" start="4011007/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="1412411/10000s" start="1412411/10000s" duration="229229/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="4467463/30000s" start="4467463/30000s" duration="3003/400s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A2" ref="r2" offset="4691687/30000s" start="4691687/30000s" duration="19019/2500s">
+              <mc-source angleID="A2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="983983/6000s" start="983983/6000s" duration="3003/400s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="257257/1500s" start="257257/1500s" duration="223223/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="5368363/30000s" start="5368363/30000s" duration="37037/5000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="1118117/6000s" start="1118117/6000s" duration="11011/1500s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="387387/2000s" start="387387/2000s" duration="37037/5000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="2011009/10000s" start="2011009/10000s" duration="11011/1500s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="B43" ref="r2" offset="6253247/30000s" start="6253247/30000s" duration="29029/3750s">
+              <mc-source angleID="B43" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="27027/125s" start="27027/125s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="3356353/15000s" start="3356353/15000s" duration="229229/30000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1388387/6000s" start="1388387/6000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="3580577/15000s" start="3580577/15000s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1478477/6000s" start="1478477/6000s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="1904903/7500s" start="1904903/7500s" duration="3003/400s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="7844837/30000s" start="7844837/30000s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="4031027/15000s" start="4031027/15000s" duration="11011/1250s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="4163159/15000s" start="4163159/15000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="178178/625s" start="178178/625s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="4385381/15000s" start="4385381/15000s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A48" ref="r2" offset="2995993/10000s" start="2995993/10000s" duration="37037/5000s">
+              <mc-source angleID="A48" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="3070067/10000s" start="3070067/10000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A65" ref="r2" offset="943943/3000s" start="943943/3000s" duration="9009/1250s">
+              <mc-source angleID="A65" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V4" ref="r2" offset="4827823/15000s" start="4827823/15000s" duration="53053/6000s">
+              <mc-source angleID="A55_S1_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="9920911/30000s" start="9920911/30000s" duration="11011/1500s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="3380377/10000s" start="3380377/10000s" duration="67067/7500s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="26026/75s" start="26026/75s" duration="1001/200s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - 07-Miss-Magic">
+        <sequence format="r1" duration="281281/1875s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63" ref="r2" offset="0s" start="0s" duration="259259/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="259259/30000s" start="259259/30000s" duration="83083/10000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="127127/7500s" start="127127/7500s" duration="79079/10000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57" ref="r2" offset="149149/6000s" start="149149/6000s" duration="37037/5000s">
+              <mc-source angleID="A57" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="967967/30000s" start="967967/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="79079/2000s" start="79079/2000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A2" ref="r2" offset="353353/7500s" start="353353/7500s" duration="19019/2500s">
+              <mc-source angleID="A2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1640639/30000s" start="1640639/30000s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="1868867/30000s" start="1868867/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1044043/15000s" start="1044043/15000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="461461/6000s" start="461461/6000s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1262261/15000s" start="1262261/15000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="183183/2000s" start="183183/2000s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A65" ref="r2" offset="991991/10000s" start="991991/10000s" duration="37037/5000s">
+              <mc-source angleID="A65" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="213213/2000s" start="213213/2000s" duration="29029/3750s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="3430427/30000s" start="3430427/30000s" duration="223223/30000s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="73073/600s" start="73073/600s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="3872869/30000s" start="3872869/30000s" duration="3003/400s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="2049047/15000s" start="2049047/15000s" duration="21021/2500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="2175173/15000s" start="2175173/15000s" duration="1001/200s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - 08-Take-Five">
+        <sequence format="r1" duration="1018017/2000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63" ref="r2" offset="0s" start="0s" duration="43043/5000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="43043/5000s" start="43043/5000s" duration="259259/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="517517/30000s" start="517517/30000s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="149149/6000s" start="149149/6000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="241241/7500s" start="241241/7500s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="119119/3000s" start="119119/3000s" duration="37037/5000s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="353353/7500s" start="353353/7500s" duration="11011/1500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="34034/625s" start="34034/625s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="371371/6000s" start="371371/6000s" duration="73073/10000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1038037/15000s" start="1038037/15000s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1152151/15000s" start="1152151/15000s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="843843/10000s" start="843843/10000s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57" ref="r2" offset="23023/250s" start="23023/250s" duration="223223/30000s">
+              <mc-source angleID="A57" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="373373/3750s" start="373373/3750s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="1070069/10000s" start="1070069/10000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="571571/5000s" start="571571/5000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="911911/7500s" start="911911/7500s" duration="37037/5000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="1934933/15000s" start="1934933/15000s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="4101097/30000s" start="4101097/30000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="18018/125s" start="18018/125s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="4541537/30000s" start="4541537/30000s" duration="37037/5000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="4763759/30000s" start="4763759/30000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A2" ref="r2" offset="1664663/10000s" start="1664663/10000s" duration="37037/5000s">
+              <mc-source angleID="A2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="521521/3000s" start="521521/3000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="68068/375s" start="68068/375s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A65" ref="r2" offset="189189/1000s" start="189189/1000s" duration="217217/30000s">
+              <mc-source angleID="A65" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="368368/1875s" start="368368/1875s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="1020019/5000s" start="1020019/5000s" duration="217217/30000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="6337331/30000s" start="6337331/30000s" duration="11011/1500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="6557551/30000s" start="6557551/30000s" duration="19019/2500s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="6785779/30000s" start="6785779/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="3502499/15000s" start="3502499/15000s" duration="73073/10000s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V1" ref="r2" offset="7224217/30000s" start="7224217/30000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="31031/125s" start="31031/125s" duration="16016/1875s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V4" ref="r2" offset="481481/1875s" start="481481/1875s" duration="11011/1250s">
+              <mc-source angleID="A55_S1_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="199199/750s" start="199199/750s" duration="83083/10000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="8217209/30000s" start="8217209/30000s" duration="16016/1875s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1694693/6000s" start="1694693/6000s" duration="43043/5000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="8731723/30000s" start="8731723/30000s" duration="87087/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1124123/3750s" start="1124123/3750s" duration="253253/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="3082079/10000s" start="3082079/10000s" duration="253253/30000s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="949949/3000s" start="949949/3000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="9728719/30000s" start="9728719/30000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="9958949/30000s" start="9958949/30000s" duration="29029/3750s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="10191181/30000s" start="10191181/30000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="347347/1000s" start="347347/1000s" duration="11011/1500s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="1064063/3000s" start="1064063/3000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="181181/500s" start="181181/500s" duration="113113/15000s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="5548543/15000s" start="5548543/15000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="11320309/30000s" start="11320309/30000s" duration="113113/15000s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="769769/2000s" start="769769/2000s" duration="29029/3750s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="1472471/3750s" start="1472471/3750s" duration="3003/400s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="12004993/30000s" start="12004993/30000s" duration="77077/10000s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="12235223/30000s" start="12235223/30000s" duration="39039/5000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="12469457/30000s" start="12469457/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="12695683/30000s" start="12695683/30000s" duration="217217/30000s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="12913901/30000s" start="12913901/30000s" duration="223223/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="3284281/7500s" start="3284281/7500s" duration="77077/10000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="2673671/6000s" start="2673671/6000s" duration="113113/15000s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="4531527/10000s" start="4531527/10000s" duration="223223/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V2" ref="r2" offset="3454451/7500s" start="3454451/7500s" duration="19019/2500s">
+              <mc-source angleID="A55_S1_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A51" ref="r2" offset="877877/1875s" start="877877/1875s" duration="71071/10000s">
+              <mc-source angleID="A51" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V3" ref="r2" offset="2851849/6000s" start="2851849/6000s" duration="229229/30000s">
+              <mc-source angleID="A55_S1_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_S1_V5" ref="r2" offset="7244237/15000s" start="7244237/15000s" duration="29029/3750s">
+              <mc-source angleID="A55_S1_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63" ref="r2" offset="2453451/5000s" start="2453451/5000s" duration="223223/30000s">
+              <mc-source angleID="A63" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58_S1" ref="r2" offset="1494493/3000s" start="1494493/3000s" duration="13013/1200s">
+              <mc-source angleID="A58_S1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - Set 2 - 01 - Strange Donkey">
+        <sequence format="r1" duration="2085083/7500s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63_S2" ref="r2" offset="0s" start="0s" duration="87087/10000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="87087/10000s" start="87087/10000s" duration="131131/15000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="523523/30000s" start="523523/30000s" duration="7007/1200s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A3" ref="r2" offset="349349/15000s" start="349349/15000s" duration="7007/1200s">
+              <mc-source angleID="A3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="437437/15000s" start="437437/15000s" duration="31031/5000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="353353/10000s" start="353353/10000s" duration="73073/10000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="213213/5000s" start="213213/5000s" duration="37037/5000s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="1001/20s" start="1001/20s" duration="39039/5000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="289289/5000s" start="289289/5000s" duration="77077/10000s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="131131/2000s" start="131131/2000s" duration="47047/6000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="11011/150s" start="11011/150s" duration="11011/1500s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="121121/1500s" start="121121/1500s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="331331/3750s" start="331331/3750s" duration="3003/400s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="2875873/30000s" start="2875873/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="3094091/30000s" start="3094091/30000s" duration="217217/30000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="1104103/10000s" start="1104103/10000s" duration="29029/3750s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="3544541/30000s" start="3544541/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="3770767/30000s" start="3770767/30000s" duration="73073/10000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V1" ref="r2" offset="1994993/15000s" start="1994993/15000s" duration="11011/1500s">
+              <mc-source angleID="A55_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="701701/5000s" start="701701/5000s" duration="11011/1500s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="4431427/30000s" start="4431427/30000s" duration="17017/2000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="4685681/30000s" start="4685681/30000s" duration="43043/5000s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="4943939/30000s" start="4943939/30000s" duration="3003/400s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="1292291/7500s" start="1292291/7500s" duration="19019/2500s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="337337/1875s" start="337337/1875s" duration="9009/1250s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="1870869/10000s" start="1870869/10000s" duration="217217/30000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="233233/1200s" start="233233/1200s" duration="9009/1250s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="151151/750s" start="151151/750s" duration="19019/2500s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1568567/7500s" start="1568567/7500s" duration="77077/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="6505499/30000s" start="6505499/30000s" duration="37037/5000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="6727721/30000s" start="6727721/30000s" duration="77077/10000s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="869869/3750s" start="869869/3750s" duration="9009/1250s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="2391389/10000s" start="2391389/10000s" duration="47047/6000s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="7410403/30000s" start="7410403/30000s" duration="19019/2500s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="763763/3000s" start="763763/3000s" duration="11011/1500s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A66" ref="r2" offset="2619617/10000s" start="2619617/10000s" duration="87087/10000s">
+              <mc-source angleID="A66" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="8119111/30000s" start="8119111/30000s" duration="11011/1500s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - Set 2 - 02 - Chameleon">
+        <sequence format="r1" duration="6539533/30000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63_S2" ref="r2" offset="0s" start="0s" duration="89089/10000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="89089/10000s" start="89089/10000s" duration="11011/1250s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V1" ref="r2" offset="53053/3000s" start="53053/3000s" duration="3003/400s">
+              <mc-source angleID="A55_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="151151/6000s" start="151151/6000s" duration="11011/1500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="61061/1875s" start="61061/1875s" duration="73073/10000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="199199/5000s" start="199199/5000s" duration="113113/15000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="1422421/30000s" start="1422421/30000s" duration="77077/10000s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="1652651/30000s" start="1652651/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A3" ref="r2" offset="313313/5000s" start="313313/5000s" duration="3003/400s">
+              <mc-source angleID="A3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V4" ref="r2" offset="1052051/15000s" start="1052051/15000s" duration="19019/2500s">
+              <mc-source angleID="A55_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="233233/3000s" start="233233/3000s" duration="229229/30000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="853853/10000s" start="853853/10000s" duration="77077/10000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="93093/1000s" start="93093/1000s" duration="229229/30000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="3022019/30000s" start="3022019/30000s" duration="3003/400s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="811811/7500s" start="811811/7500s" duration="19019/2500s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="217217/1875s" start="217217/1875s" duration="29029/3750s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="463463/3750s" start="463463/3750s" duration="229229/30000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1968967/15000s" start="1968967/15000s" duration="29029/3750s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="2085083/15000s" start="2085083/15000s" duration="223223/30000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1464463/10000s" start="1464463/10000s" duration="77077/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="77077/500s" start="77077/500s" duration="77077/10000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1618617/10000s" start="1618617/10000s" duration="39039/5000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="1272271/7500s" start="1272271/7500s" duration="11011/1500s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1062061/6000s" start="1062061/6000s" duration="9009/1250s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="23023/125s" start="23023/125s" duration="19019/2500s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="479479/2500s" start="479479/2500s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="249249/1250s" start="249249/1250s" duration="223223/30000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A66" ref="r2" offset="6205199/30000s" start="6205199/30000s" duration="73073/10000s">
+              <mc-source angleID="A66" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="3212209/15000s" start="3212209/15000s" duration="23023/6000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - Set 2 - 03 - Where Pathways Meet">
+        <sequence format="r1" duration="979979/5000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63_S2" ref="r2" offset="0s" start="0s" duration="43043/5000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="43043/5000s" start="43043/5000s" duration="43043/5000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="B45" ref="r2" offset="103103/6000s" start="103103/6000s" duration="19019/2500s">
+              <mc-source angleID="B45" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="743743/30000s" start="743743/30000s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="971971/30000s" start="971971/30000s" duration="229229/30000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1001/25s" start="1001/25s" duration="11011/1500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="1422421/30000s" start="1422421/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="549549/10000s" start="549549/10000s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="1001/16s" start="1001/16s" duration="11011/1500s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="419419/6000s" start="419419/6000s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="2325323/30000s" start="2325323/30000s" duration="77077/10000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V1" ref="r2" offset="851851/10000s" start="851851/10000s" duration="77077/10000s">
+              <mc-source angleID="A55_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="58058/625s" start="58058/625s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="251251/2500s" start="251251/2500s" duration="113113/15000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V4" ref="r2" offset="1620619/15000s" start="1620619/15000s" duration="19019/2500s">
+              <mc-source angleID="A55_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="1734733/15000s" start="1734733/15000s" duration="229229/30000s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="739739/6000s" start="739739/6000s" duration="223223/30000s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="3922919/30000s" start="3922919/30000s" duration="37037/5000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A3" ref="r2" offset="69069/500s" start="69069/500s" duration="73073/10000s">
+              <mc-source angleID="A3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1454453/10000s" start="1454453/10000s" duration="3003/400s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A66" ref="r2" offset="191191/1250s" start="191191/1250s" duration="253253/30000s">
+              <mc-source angleID="A66" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="4841837/30000s" start="4841837/30000s" duration="19019/2500s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1014013/6000s" start="1014013/6000s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="5298293/30000s" start="5298293/30000s" duration="37037/5000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="919919/5000s" start="919919/5000s" duration="9009/1250s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="191191/1000s" start="191191/1000s" duration="3003/625s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - Set 2 - 04 - Ududududud">
+        <sequence format="r1" duration="261261/1250s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63_S2" ref="r2" offset="0s" start="0s" duration="17017/2000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="17017/2000s" start="17017/2000s" duration="223223/30000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V1" ref="r2" offset="239239/15000s" start="239239/15000s" duration="53053/6000s">
+              <mc-source angleID="A55_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="743743/30000s" start="743743/30000s" duration="77077/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="487487/15000s" start="487487/15000s" duration="37037/5000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="299299/7500s" start="299299/7500s" duration="107107/15000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="47047/1000s" start="47047/1000s" duration="19019/2500s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="273273/5000s" start="273273/5000s" duration="37037/5000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="31031/500s" start="31031/500s" duration="19019/2500s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="2089087/30000s" start="2089087/30000s" duration="113113/15000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="1158157/15000s" start="1158157/15000s" duration="3003/400s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="423423/5000s" start="423423/5000s" duration="47047/6000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="1388387/15000s" start="1388387/15000s" duration="11011/1500s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="499499/5000s" start="499499/5000s" duration="73073/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="1072071/10000s" start="1072071/10000s" duration="3003/400s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="573573/5000s" start="573573/5000s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="733733/6000s" start="733733/6000s" duration="37037/5000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="3890887/30000s" start="3890887/30000s" duration="217217/30000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="171171/1250s" start="171171/1250s" duration="73073/10000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1442441/10000s" start="1442441/10000s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="1518517/10000s" start="1518517/10000s" duration="73073/10000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="159159/1000s" start="159159/1000s" duration="77077/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="1001/6s" start="1001/6s" duration="229229/30000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="523523/3000s" start="523523/3000s" duration="3003/400s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A3" ref="r2" offset="1092091/6000s" start="1092091/6000s" duration="3003/400s">
+              <mc-source angleID="A3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="1894893/10000s" start="1894893/10000s" duration="113113/15000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A66" ref="r2" offset="2955953/15000s" start="2955953/15000s" duration="39039/5000s">
+              <mc-source angleID="A66" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="6145139/30000s" start="6145139/30000s" duration="31031/7500s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - Set 2 - 05 - Watermelon Man">
+        <sequence format="r1" duration="231231/1250s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63_S2" ref="r2" offset="0s" start="0s" duration="16016/1875s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="16016/1875s" start="16016/1875s" duration="17017/2000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="511511/30000s" start="511511/30000s" duration="223223/30000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="367367/15000s" start="367367/15000s" duration="113113/15000s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="961961/30000s" start="961961/30000s" duration="223223/30000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="74074/1875s" start="74074/1875s" duration="253253/30000s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="479479/10000s" start="479479/10000s" duration="11011/1500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A52" ref="r2" offset="1658657/30000s" start="1658657/30000s" duration="11011/1500s">
+              <mc-source angleID="A52" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="313313/5000s" start="313313/5000s" duration="217217/30000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A3" ref="r2" offset="419419/6000s" start="419419/6000s" duration="223223/30000s">
+              <mc-source angleID="A3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V1" ref="r2" offset="1160159/15000s" start="1160159/15000s" duration="229229/30000s">
+              <mc-source angleID="A55_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A66" ref="r2" offset="849849/10000s" start="849849/10000s" duration="21021/2500s">
+              <mc-source angleID="A66" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="933933/10000s" start="933933/10000s" duration="11011/1500s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="3022019/30000s" start="3022019/30000s" duration="73073/10000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V4" ref="r2" offset="1620619/15000s" start="1620619/15000s" duration="113113/15000s">
+              <mc-source angleID="A55_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="231231/2000s" start="231231/2000s" duration="19019/2500s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="923923/7500s" start="923923/7500s" duration="19019/2500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="49049/375s" start="49049/375s" duration="113113/15000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="691691/5000s" start="691691/5000s" duration="77077/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="1460459/10000s" start="1460459/10000s" duration="19019/2500s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="307307/2000s" start="307307/2000s" duration="229229/30000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="2419417/15000s" start="2419417/15000s" duration="223223/30000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="5062057/30000s" start="5062057/30000s" duration="223223/30000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="5286281/30000s" start="5286281/30000s" duration="11011/1250s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - Set 2 - 06 - Fully Donkified">
+        <sequence format="r1" duration="911911/6000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63_S2" ref="r2" offset="0s" start="0s" duration="53053/6000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="53053/6000s" start="53053/6000s" duration="17017/2000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V1" ref="r2" offset="13013/750s" start="13013/750s" duration="11011/1500s">
+              <mc-source angleID="A55_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="37037/1500s" start="37037/1500s" duration="11011/1500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A3" ref="r2" offset="961961/30000s" start="961961/30000s" duration="77077/10000s">
+              <mc-source angleID="A3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="397397/10000s" start="397397/10000s" duration="107107/15000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="703703/15000s" start="703703/15000s" duration="3003/400s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V4" ref="r2" offset="163163/3000s" start="163163/3000s" duration="229229/30000s">
+              <mc-source angleID="A55_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="31031/500s" start="31031/500s" duration="37037/5000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="2083081/30000s" start="2083081/30000s" duration="29029/3750s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1158157/15000s" start="1158157/15000s" duration="29029/3750s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A66" ref="r2" offset="1274273/15000s" start="1274273/15000s" duration="43043/5000s">
+              <mc-source angleID="A66" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="B46" ref="r2" offset="701701/7500s" start="701701/7500s" duration="113113/15000s">
+              <mc-source angleID="B46" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="101101/1000s" start="101101/1000s" duration="229229/30000s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="3262259/30000s" start="3262259/30000s" duration="229229/30000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="1164163/10000s" start="1164163/10000s" duration="37037/5000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="371371/3000s" start="371371/3000s" duration="37037/5000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="983983/7500s" start="983983/7500s" duration="73073/10000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="4155151/30000s" start="4155151/30000s" duration="3003/400s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="547547/3750s" start="547547/3750s" duration="3003/500s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - Set 2 - 07 - Mr PC">
+        <sequence format="r1" duration="949949/5000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63_S2" ref="r2" offset="0s" start="0s" duration="131131/15000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="131131/15000s" start="131131/15000s" duration="53053/6000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V1" ref="r2" offset="527527/30000s" start="527527/30000s" duration="37037/5000s">
+              <mc-source angleID="A55_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="749749/30000s" start="749749/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="121121/3750s" start="121121/3750s" duration="19019/2500s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="299299/7500s" start="299299/7500s" duration="37037/5000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A3" ref="r2" offset="709709/15000s" start="709709/15000s" duration="223223/30000s">
+              <mc-source angleID="A3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="547547/10000s" start="547547/10000s" duration="113113/15000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A66" ref="r2" offset="1868867/30000s" start="1868867/30000s" duration="223223/30000s">
+              <mc-source angleID="A66" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="209209/3000s" start="209209/3000s" duration="3003/400s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="463463/6000s" start="463463/6000s" duration="229229/30000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="53053/625s" start="53053/625s" duration="73073/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="921921/10000s" start="921921/10000s" duration="113113/15000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="299299/3000s" start="299299/3000s" duration="3003/400s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="1608607/15000s" start="1608607/15000s" duration="11011/1500s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="229229/2000s" start="229229/2000s" duration="113113/15000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="3664661/30000s" start="3664661/30000s" duration="223223/30000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="971971/7500s" start="971971/7500s" duration="11011/1500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="171171/1250s" start="171171/1250s" duration="223223/30000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="541541/3750s" start="541541/3750s" duration="113113/15000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="759759/5000s" start="759759/5000s" duration="37037/5000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="199199/1250s" start="199199/1250s" duration="113113/15000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="2503501/15000s" start="2503501/15000s" duration="223223/30000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V4" ref="r2" offset="209209/1200s" start="209209/1200s" duration="73073/10000s">
+              <mc-source angleID="A55_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="1362361/7500s" start="1362361/7500s" duration="1001/120s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+      <project name="donkeysliveatthehalloct2026 — Track Videos (16) - Set 2 - 08 - All of Me">
+        <sequence format="r1" duration="7050043/30000s" tcStart="0s" tcFormat="NDF">
+          <spine>
+            <mc-clip name="A63_S2" ref="r2" offset="0s" start="0s" duration="259259/30000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="259259/30000s" start="259259/30000s" duration="3003/400s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="121121/7500s" start="121121/7500s" duration="217217/30000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="701701/30000s" start="701701/30000s" duration="11011/1500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="461461/15000s" start="461461/15000s" duration="217217/30000s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1140139/30000s" start="1140139/30000s" duration="217217/30000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A3" ref="r2" offset="113113/2500s" start="113113/2500s" duration="73073/10000s">
+              <mc-source angleID="A3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="21021/400s" start="21021/400s" duration="11011/1500s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A66" ref="r2" offset="359359/6000s" start="359359/6000s" duration="223223/30000s">
+              <mc-source angleID="A66" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V1" ref="r2" offset="1010009/15000s" start="1010009/15000s" duration="11011/1500s">
+              <mc-source angleID="A55_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="2241239/30000s" start="2241239/30000s" duration="19019/2500s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="2469467/30000s" start="2469467/30000s" duration="37037/5000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="56056/625s" start="56056/625s" duration="77077/10000s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="973973/10000s" start="973973/10000s" duration="11011/1500s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="3142139/30000s" start="3142139/30000s" duration="19019/2500s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="3370367/30000s" start="3370367/30000s" duration="73073/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A58" ref="r2" offset="1794793/15000s" start="1794793/15000s" duration="29029/3750s">
+              <mc-source angleID="A58" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1910909/15000s" start="1910909/15000s" duration="77077/10000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="4053049/30000s" start="4053049/30000s" duration="9009/1250s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V4" ref="r2" offset="853853/6000s" start="853853/6000s" duration="77077/10000s">
+              <mc-source angleID="A55_V4" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V5" ref="r2" offset="281281/1875s" start="281281/1875s" duration="3003/400s">
+              <mc-source angleID="A55_V5" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="59059/375s" start="59059/375s" duration="37037/5000s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="2473471/15000s" start="2473471/15000s" duration="223223/30000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="1034033/6000s" start="1034033/6000s" duration="3003/400s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="539539/3000s" start="539539/3000s" duration="9009/1250s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V2" ref="r2" offset="2805803/15000s" start="2805803/15000s" duration="29029/3750s">
+              <mc-source angleID="A55_V2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="973973/5000s" start="973973/5000s" duration="119119/15000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V1" ref="r2" offset="1520519/7500s" start="1520519/7500s" duration="77077/10000s">
+              <mc-source angleID="A55_V1" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A57_S2" ref="r2" offset="6313307/30000s" start="6313307/30000s" duration="131131/15000s">
+              <mc-source angleID="A57_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A55_V3" ref="r2" offset="6575569/30000s" start="6575569/30000s" duration="17017/2000s">
+              <mc-source angleID="A55_V3" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+            <mc-clip name="A63_S2" ref="r2" offset="853853/3750s" start="853853/3750s" duration="73073/10000s">
+              <mc-source angleID="A63_S2" srcEnable="video"/>
+              <mc-source angleID="AUD_MASTER" srcEnable="audio"/>
+            </mc-clip>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>
